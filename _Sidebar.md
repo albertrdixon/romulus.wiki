@@ -4,4 +4,4 @@
 
 ##### Examples
 
-  * [Examples](../blob/master/examples)
+  * [Examples](../tree/master/examples)

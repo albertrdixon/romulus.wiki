@@ -11,4 +11,4 @@ Romulus is a kubernetes ingress controller that supports different loadbalancers
 
 ###### Examples
 
-* [Examples](../blob/master/examples)
+* [Examples](../tree/master/examples)
