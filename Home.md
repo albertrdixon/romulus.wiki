@@ -2,8 +2,8 @@ Romulus is a kubernetes ingress controller that supports different loadbalancers
 
 ###### Supported Backends
 
-* [Vulcan Proxy](vulcand.github.io)
-* [Traefik Proxy](traefik.github.io)
+* [Vulcan Proxy](http://vulcand.github.io)
+* [Traefik Proxy](http://traefik.github.io)
 
 ###### How to Customize
 
