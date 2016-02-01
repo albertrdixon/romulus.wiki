@@ -20,7 +20,7 @@ __ROUTE PARTS__
 |---|---|
 | `romulus/host` | `string` Host route part |
 | `romulus/path` | `string` Path route part |
-| `romulus/prefix` | `string` Path Prefix route part |
+| `romulus/prefix` | `string` Path Prefix route part. If given, this is prefered over `path` in `vulcand` |
 | `romulus/methods` | `string` HTTP Method route matcher. Format: `method1; method2; ...` |
 | `romulus/headers` | `string` HTTP Header route matcher. Format: `header1=value; header2=value; ...` |
 
