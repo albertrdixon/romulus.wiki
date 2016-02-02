@@ -28,8 +28,8 @@ __FRONTEND SETTINGS__
 
 | annotations | description |
 |---|---|
-| `romulus/pass_host_header` | `bool` Pass `Host` header on to backend resource untouched |
-| `romulus/trust_forward_headers` | `bool` Pass `X-Forward` headers on to backends untouched |
+| `romulus/pass_host_header` | `bool`  Pass `Host` header on to backends untouched. __Default:__ `true` |
+| `romulus/trust_forward_headers` | `bool`  Pass `X-Forward` headers on to backends untouched. __Default:__ `true` |
 
 __BACKEND SETTINGS__
 
