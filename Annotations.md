@@ -8,9 +8,11 @@ If your service defines more than one port, then annotations specific for that p
 
 For most route part annotations you can define regexp values with `|expression|`, e.g. `romulus/path: |/foo/.*|`, `romulus/methods: |(GET|PUT)|`
 
-Items of type `bool` must be strings parseable by [strconv.ParseBool](https://golang.org/pkg/strconv/#ParseBool)
+Items of type `bool` must be strings parseable by [`strconv.ParseBool`](https://golang.org/pkg/strconv/#ParseBool)
 
-Items of type `int` must be strings parseable by [strconv.Atoi](https://golang.org/pkg/strconv/#Atoi)
+Items of type `int` must be strings parseable by [`strconv.Atoi`](https://golang.org/pkg/strconv/#Atoi)
+
+Items of type `json` must be valid json strings Unmarshalable by [`encoding/json`](https://godoc.org/encoding/json)
 
 ### Available annotations
 
