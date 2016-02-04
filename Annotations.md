@@ -30,8 +30,8 @@ __FRONTEND SETTINGS__
 |---|---|
 | `romulus/pass_host_header` | `bool`  Pass `Host` header on to backends untouched. __Default:__ `true` |
 | `romulus/trust_forward_headers` | `bool`  Pass `X-Forward` headers on to backends untouched. __Default:__ `true` |
-| `romulus/max_req_size` | `string` Maximum request size. Format is the same as kubernetes memory limits. __Default:__ `1Mi` |
-| `romulus/max_resp_size` | `string` Maximum response size. Format is the same as kubernetes memory limits. __Defaults:__ `1Mi` |
+| `romulus/max_req_size` | `string` Maximum request size. Format follows [kubernetes resource quantities](https://github.com/kubernetes/kubernetes/blob/master/docs/design/resources.md#resource-quantities). __Default:__ `1Mi` |
+| `romulus/max_resp_size` | `string` Maximum response size. Format follows [kubernetes resource quantities](https://github.com/kubernetes/kubernetes/blob/master/docs/design/resources.md#resource-quantities). __Defaults:__ `1Mi` |
 
 __BACKEND SETTINGS__
 
