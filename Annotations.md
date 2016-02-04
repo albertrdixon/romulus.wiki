@@ -32,6 +32,7 @@ __FRONTEND SETTINGS__
 | `romulus/trust_forward_headers` | `bool`  Pass `X-Forward` headers on to backends untouched. __Default:__ `true` |
 | `romulus/max_req_size` | `string` Maximum request size. Format follows [kubernetes resource quantities](https://github.com/kubernetes/kubernetes/blob/master/docs/design/resources.md#resource-quantities). __Default:__ `1Mi` |
 | `romulus/max_resp_size` | `string` Maximum response size. Format follows [kubernetes resource quantities](https://github.com/kubernetes/kubernetes/blob/master/docs/design/resources.md#resource-quantities). __Defaults:__ `1Mi` |
+| `romulus/frontend_settings` | `json object` JSON representation of specific settings for your loadbalancer's frontend implementation. Will overwrite other settings. |
 
 __BACKEND SETTINGS__
 
@@ -39,13 +40,12 @@ __BACKEND SETTINGS__
 |---|---|
 | `romulus/failover_expression` | `string` Expression defining when to failover to the next backend server. See your loadbalancer documentation for syntax |
 | `romulus/websocket` | `bool` Is this a websocket service? |
+| `romulus/backend_settings` | `json object` JSON representation of specific settings for your loadbalancer's backend implementation. Will overwrite other settings. |
 
 __VULCAND SPECIFIC__
 
 | annotations | description |
 |---|---|
-| `romulus/frontend_settings` | `json object` JSON representation of [model.HTTPFrontendSettings](http://vulcand.github.io/proxy.html#frontends) |
-| `romulus/backend_settings` | `json object` JSON representation of [model.HTTPBackendSettings](http://vulcand.github.io/proxy.html#backends-and-servers) |
 | `romulus/dial_timeout` | `string` Socket connect timeout. Must be parseable by [time.ParseDuration](https://godoc.org/time#ParseDuration) |
 | `romulus/read_timeout` | `string` Socket read timeout. Must be parseable by [time.ParseDuration](https://godoc.org/time#ParseDuration) |
 | `romulus/max_idle_conns_per_host` | `int` Number of idle connections to be kept per host |
