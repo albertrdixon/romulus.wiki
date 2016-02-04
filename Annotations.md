@@ -12,7 +12,7 @@ Items of type `bool` must be strings parseable by [`strconv.ParseBool`](https://
 
 Items of type `int` must be strings parseable by [`strconv.Atoi`](https://golang.org/pkg/strconv/#Atoi)
 
-Items of type `json` must be valid json strings Unmarshalable by [`encoding/json`](https://godoc.org/encoding/json)
+Items of type `json` must be a valid json string Unmarshalable by [`encoding/json`](https://godoc.org/encoding/json)
 
 ### Available annotations
 
